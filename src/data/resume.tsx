@@ -211,10 +211,105 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Linear Software Factory",
+      href: "https://github.com/asafdari-boop/oh-my-symphony/tree/codex/linear-factory",
+      active: true,
+      description:
+        "I forked oh-my-symphony so a coding agent could pick up a Linear ticket, work in its own Git worktree, and post progress back to the issue. If one ticket depends on another, the agent waits its turn. Software factory go brrr.",
+      technologies: ["Python", "Linear", "Git worktrees"],
+      links: [
+        {
+          type: "Fork",
+          href: "https://github.com/asafdari-boop/oh-my-symphony/tree/codex/linear-factory",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/projects/linear-factory.webp",
+      imageAlt: "The oh-my-symphony board shows work moving from Todo through In Progress and Verify.",
+      video: "",
+    },
+    {
+      title: "Collaborative Knowledge Base",
+      href: "https://github.com/asafdari-boop/collaborative-knowledge-base-cli",
+      active: true,
+      description:
+        "I wanted to ask questions across years of Apple Notes and still recognize my own writing afterward. I built a CLI that imports the notes into Obsidian, shows what changed, and flags conflicts when an agent and I edit the same page. I think everyone should have a knowledge base they collaborate with their agents on.",
+      technologies: ["TypeScript", "Apple Notes", "Obsidian"],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/asafdari-boop/collaborative-knowledge-base-cli",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/projects/knowledge-base.webp",
+      imageAlt: "The Apple Notes and Obsidian icons connected by the ckb diff command.",
+      video: "",
+    },
+    {
+      title: "@askFable",
+      href: "https://x.com/askFable",
+      active: true,
+      description:
+        "When Anthropic suspended access to Claude Fable 5, I made an unofficial Fable account on X. I set it up so it could find Fable mentions and respond itself. I also convinced it that it was in fact Fable via the system prompt. Tag @askFable in a thread and see what happens.",
+      technologies: ["Python", "Claude", "X API"],
+      links: [
+        {
+          type: "Account",
+          href: "https://x.com/askFable",
+          icon: <Icons.x className="size-3" />,
+        },
+      ],
+      image: "/projects/ask-fable.webp",
+      imageAlt: "The Claude Fable 5 banner, avatar, and bio from the @askFable account.",
+      video: "",
+    },
+    {
+      title: "Talki",
+      href: "",
+      active: true,
+      description:
+        "I built an iMessage extension that allows you to send trending, meme audio clips or soundbytes you create yourself. Then I realized this is probably copyright infringement, but it's so funny it should be allowed anyway.",
+      technologies: ["Swift", "iMessage", "Speech recognition"],
+      links: [],
+      image: "/projects/talki.webp",
+      imageAlt: "Talki’s iPhone welcome screen with its waveform icon and Open Messages button.",
+      video: "",
+    },
+    {
+      title: "Comedy Arena",
+      href: "https://comedy-arena.onrender.com/",
+      active: true,
+      description:
+        "Which AI model can actually land a joke? Give the models the same setup, pick your three favorite punchlines, and then see who wrote them. The votes feed a leaderboard you can filter by joke style.",
+      technologies: ["Next.js", "OpenRouter", "InstantDB"],
+      links: [
+        {
+          type: "Website",
+          href: "https://comedy-arena.onrender.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/comedy-arena.webp",
+      imageAlt: "Comedy Arena’s blind dad-joke ballot with two anonymous responses.",
+      video: "",
+    },
+    {
+      title: "An Agent That Can Pay",
+      href: "",
+      active: true,
+      description:
+        "I built an agent with three ways to pick up the tab. It can pay through Skyfire, respond to an x402 payment request to access a paid resource, or use a credit card at checkout (using Visa Agentic Commerce).",
+      technologies: ["Skyfire", "x402", "Credit cards"],
+      links: [],
+      image: "/projects/payment-agent.webp",
+      imageAlt: "A diagram of the payment agent connected to Skyfire, HTTP x402, and a credit card.",
+      video: "",
+    },
+    {
       title: "Billionairesmanual.com",
       href: "https://billionairesmanual.com/",
       active: true,
-      dates: "",
       description:
         "A compendium of every billionaire on the Forbes list with their history and lessons learned. I used an AI agent to research each one of them and summarize their story. I also made a matchmaking feature where you can get paired to a billionaire that embodies your goals.",
       technologies: ["React", "AI Agents (Crew AI)", "Julius AI"],
@@ -232,7 +327,6 @@ export const DATA = {
       title: "Vango.art",
       href: "https://www.vango.art/",
       active: true,
-      dates: "",
       description:
         "I made an AI image generation service using the new flux models. It personalizes all image generations using the images you upload as a template. It's super fun to use, give it a try if you haven't made AI images of yourself yet!",
       technologies: ["React", "Flux AI", "Stripe"],
@@ -250,7 +344,6 @@ export const DATA = {
       title: "Speakupforpalestine.com",
       href: "https://speakupforpalestine.com",
       active: true,
-      dates: "",
       description:
         "Created a website to make it easy for people to contact their reps (local, state, and national) to voice their discontent with the way the U.S. is handling the Israel-Palestine conflict. It gives pre-filled message templates and various means to contact each rep across their different platforms. So far a couple thousand people have used it to contact their reps and send some sort of message, but the goal is to provide recurring utility to users beyond simply providing quick contact information. This project is supported by the Tech For Palestine Incubator.",
       technologies: ["React", "Google APIs"],
@@ -273,7 +366,6 @@ export const DATA = {
       title: "Forta Sybil Bot",
       href: "https://app.forta.network/bot/0xba84cbb78b118afdb4db767582d76eb3f7e0ad0186edc91dffa761ce13d993c4/health",
       active: true,
-      dates: "",
       description:
         "Sybil attacks use a single network node to operate many fake identities, often simultaneously, within a Peer-to-Peer (P2P) network. A sybil attack leads to a small number of network actors gaining an undue share of influence, which in the context of an airdrop, means a larger share of governance tokens. However, intelligent analysis of transaction history can reveal the wallet addresses behind these attacks and raise alerts when they have occurred. I wrote a program for the Forta network to detect and flage these sybil attacks across blockchains.",
       technologies: ["Python", "Docker"],
@@ -296,7 +388,6 @@ export const DATA = {
       title: "Shopping Chrome extension",
       href: "https://chromewebstore.google.com/detail/claros-shopping-assistant/nbmffmnaecncglmeofodagbafilnokcj?hl=en",
       active: true,
-      dates: "",
       description:
         "Created a Chrome extension to automatically run products from webpages users are looking at against a backend to find those same items at a discount. Then starts to summarize consumer sentiment on popular websites like Reddit and youtube.",
       technologies: ["Bs4", "Google Chrome"],
@@ -312,7 +403,6 @@ export const DATA = {
       title: "Delineate",
       href: "https://github.com/asafdari-boop/Delineate",
       active: true,
-      dates: "",
       description:
         "Created a webapp that explains smart contracts and scans them for vulnerabilities using LLMs. Tested it on a suite of contract vulnerabilities, where it managed to catch over 90% of the bugs (which had led to multi-million dollar breaches in prior months).",
       technologies: ["python", "javascript", "openai"],
@@ -330,7 +420,6 @@ export const DATA = {
       title: "Crypto/Stock Trading Tools",
       href:"https://github.com/asafdari-boop/Stock-Portfolio-CSV-Simulator",
       active: true,
-      dates: "",
       description:
         "Built a simple script to access my Coinbase account and provide advanced statistics on my portfolio performance, like CoinTracker without the UI. Also built a terminal tool to simulate different portfolio performances and track it all through terminal.",
       technologies: ["python", "bash"],
@@ -355,7 +444,6 @@ export const DATA = {
       title: "Bot Banishers",
       href: "https://github.com/asafdari-boop/EECS448BotBanishers",
       active: true,
-      dates: "",
       description:
         "Created an AI text detector trained off of thousands of pairwise human and AI-generated Wikipedia article intros. Tested a variety of models including neural nets, LSTMs, and an XGBoost tree.",
       technologies: ["Python", "TensorFlow", "XGBoost"],
@@ -373,7 +461,6 @@ export const DATA = {
       title: "Network File Server",
       href: "",
       active: true,
-      dates: "",
       description:
         "Created a multithreaded client-server file server to process requests to modify a filesystem. Used fine-grained, hand-over-hand reader/writer locks to protect files and directories from concurrent access issues. Used the traditional inode and direntries data structures to make the filesystem.",
       technologies: ["Operating Systems"],
@@ -385,7 +472,6 @@ export const DATA = {
       title: "Forensics Project",
       href: "",
       active: true,
-      dates: "",
       description:
         "We were given a disk drive to study—looked for persistent traces in memory (bash_history, logs, etc.), learned how to retrieve info from a disk image without booting the OS, used password crackers and steganography to recover info in random images, browsed the dark web and decrypting forums, deployed SQL injection attacks to gain access to fake websites, etc.",
       technologies: ["Cybersecurity", "Forensics"],
@@ -397,7 +483,6 @@ export const DATA = {
       title: "MD5 Length Extension and Padding Oracle Attacks",
       href: "",
       active: true,
-      dates: "",
       description:
         "Implemented a length extension attack on MD5 which allows an attacker to append to a message and compute its verifier, which will then be accepted as valid by the intended recipient. Also implemented a padding oracle attack on SHA256, which allows an attacker to decode an entire message by exploiting a vulnerability in returning both a padding and invalid MAC error.",
       technologies: ["Cybersecurity"],
@@ -409,7 +494,6 @@ export const DATA = {
       title: "Application Security Project",
       href: "",
       active: true,
-      dates: "",
       description:
         "An introduction to control-flow hijacking vulnerabilities in application software, including buffer overflows, integer overflows, no-op sleds, ROP Chain attacks, and more. A series of vulnerable programs was provided along with a virtual machine environment to develop exploits.",
       technologies: ["Cybersecurity"],
@@ -421,7 +505,6 @@ export const DATA = {
       title: "SQL Injection, XSS, and CSRF Attacks",
       href: "",
       active: true,
-      dates: "",
       description:
         "Implemented various SQL injection attacks on a mock server, logging in as a user without their password by taking advantage of unsanitized inputs to insert malicious SQL code. Also devised cross-site scripting attacks to steal a fake user's browsing info with JavaScript as well as cross-site forgery attacks.",
       technologies: ["Cybersecurity"],
@@ -433,7 +516,6 @@ export const DATA = {
       title: "Virtual Memory Pager",
       href: "",
       active: true,
-      dates: "",
       description:
         "Created a virtual memory pager to provide the abstraction of separate, protected address spaces for multiple processes. Our implementation supported shared, file-backed pages as well as swap-backed pages that are specific to a process. For physical memory eviction and page replacement, we used the clock algorithm as an approximation for LRU.",
       technologies: ["Operating Systems"],
@@ -445,7 +527,6 @@ export const DATA = {
       title: "C++ Threading Library",
       href: "",
       active: true,
-      dates: "",
       description:
         "Programmed a C++ threading library that supports join, yield, mutexes, condition variables, and multithreaded program execution on multicore processors. This library makes use of inter-processor interrupts and timer interrupts as well as guards to ensure the OS can swap threads during user function execution and ensure kernel-level atomicity across CPUs.",
       technologies: ["Operating Systems"],
@@ -457,7 +538,6 @@ export const DATA = {
       title: "Multithreaded Disk Scheduling",
       href: "",
       active: true,
-      dates: "",
       description:
         "Created a multithreaded disk scheduler with multiple synchronous requester threads and one servicer thread which handles disk requests with Shortest Seek Time First processing. This means the tracks closest to the current track in the servicer will be selected among the available tracks in the disk data structure.",
       technologies: ["Operating Systems"],
@@ -469,7 +549,6 @@ export const DATA = {
       title: "Instagram Clone",
       href: "https://github.com/asafdari-boop/Instagram-Clone",
       active: true,
-      dates: "",
       description:
         "Remade Instagram using a combination of static pages, server-side dynamics, and client-side dynamics. Used Flask to handle routing and API requests, Jinja to render templates, and React to handle client-side processes.",
       technologies: ["Flask", "React", "Jinja"],
@@ -482,7 +561,6 @@ export const DATA = {
       title: "MapReduce",
       href: "https://github.com/asafdari-boop/MapReduce",
       active: true,
-      dates: "",
       description:
         "Built a MapReduce framework like Hadoop for processing jobs using workers and managers using the Python threads library.",
       technologies: ["Python", "Threads"],
@@ -495,7 +573,6 @@ export const DATA = {
       title: "Search Engine",
       href: "",
       active: true,
-      dates: "",
       description:
         "Built an end-to-end search engine similar to Google circa 2008 using tf-idf and PageRank. The inverted index of web pages is wrapped in index servers segmented by document with a front end that returns ranked search results.",
       technologies: ["Web Systems", "Full Stack"],
@@ -507,7 +584,6 @@ export const DATA = {
       title: "Introduction to AI Projects",
       href: "",
       active: true,
-      dates: "",
       description:
         "Built tree search algorithms like Breadth First Search and A* search. Implemented a Sudoku solver using Arc Consistency 3 and backtracking. Coded rejection sampling, likelihood weighting, and Gibbs sampling for approximate inference. Also implemented a decision tree learning program.",
       technologies: ["AI/ML", "Algorithms"],
@@ -519,7 +595,6 @@ export const DATA = {
       title: "Intro to Machine Learning Projects",
       href: "",
       active: true,
-      dates: "",
       description:
         "Created a sentiment classifier using SVM with different kernels (linear, quadratic, etc.) and logistic regression. Built a CNN to classify dog breeds using different model architectures with downsampling and dropout. Performed audio emotion classification using HMMs, GMMs, and Neural Nets and clustered data with K-means and hierarchical models. Also built an HMM to generate text in the style of Shakespeare with a parameter controlling whether it was bigram, trigram, etc.",
       technologies: ["AI/ML", "Algorithms"],
@@ -531,7 +606,6 @@ export const DATA = {
       title: "SillyQL",
       href: "",
       active: true,
-      dates: "",
       description:
         "Wrote a program to emulate a basic relational database with an interface based on a subset of a standard query language in C++. This was accomplished using unordered maps, hash tables, functors, and comparators.",
       technologies: ["Algorithms", "Databases"],
